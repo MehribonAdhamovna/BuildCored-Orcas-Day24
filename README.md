@@ -5,7 +5,7 @@ What it does. This tool is a personal "AI Librarian" that reads through complex 
 
 Hardware concept. The core concept is Automated Datasheet Retrieval. This pipeline automates that search and find process so one can focus on building the circuit rather than reading the manual.
 
-Screen recording. 
+Screen recording. https://drive.google.com/file/d/17OzKtt6JBgH_K6Sa7hHMoi8ECdBiz1vX/view?usp=sharing
 
 What I would do differently. I would add OCR-Optical Character Recognition to better read technical drawings and circuit diagrams that are stored as images inside the PDFs. 
 
